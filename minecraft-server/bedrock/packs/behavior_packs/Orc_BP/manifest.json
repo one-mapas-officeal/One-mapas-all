@@ -1,0 +1,59 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "One Mapas - Orc",
+    "description": "Raca Orc com Furia Orc, tamanho gigante, rugido e forca bruta. Requer One Mapas Official Mods Container.",
+    "uuid": "5e585a36-d55b-54d7-a23e-552b6b869046",
+    "version": [
+      1,
+      4,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "292629ff-c8e0-5027-bbc4-52f6d5a2379c",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "bd36550e-5f4b-5610-9ad4-e9727468f599",
+      "version": [
+        1,
+        4,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "c0221682-0c43-56e1-97d3-e92b96615a35",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "One Mapas"
+    ]
+  }
+}

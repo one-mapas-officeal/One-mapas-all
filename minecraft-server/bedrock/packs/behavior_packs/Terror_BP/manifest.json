@@ -1,0 +1,67 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "One Mapas - Terror",
+    "description": "Medo, sons, sussurros e o Vulto. Nao altera o mundo nem causa dano. Requer One Mapas Official Mods Container.",
+    "uuid": "2b704c83-1690-5d86-b8a9-45371b332502",
+    "version": [
+      1,
+      4,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "05fc4a88-aac7-5972-8e38-7a760644bf36",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "541b6228-6edc-52bb-aaf3-e95f7f84fd0c",
+      "version": [
+        1,
+        4,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "c0221682-0c43-56e1-97d3-e92b96615a35",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "uuid": "35bc80f2-4576-512a-8eed-4700b541eb04",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.3.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "One Mapas"
+    ]
+  }
+}

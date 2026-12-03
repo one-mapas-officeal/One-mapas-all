@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "onemapas",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "omomc_grimorio": {
+      "textures": "textures/items/book_enchanted"
+    },
+    "omomc_amuleto": {
+      "textures": "textures/items/totem"
+    }
+  }
+}

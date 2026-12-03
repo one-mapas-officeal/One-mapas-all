@@ -1,0 +1,63 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "One Mapas Official Mods Container",
+    "description": "Nucleo obrigatorio que interliga os mods de racas One Mapas (Lobisomem, Vampiro, Anao, Fada, Elfo, Orc).",
+    "uuid": "c0221682-0c43-56e1-97d3-e92b96615a35",
+    "version": [
+      1,
+      4,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "146d0951-aa1d-5fff-a9fe-a15137263692",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "5b3277f5-4852-5a86-a9f6-90fae67a103d",
+      "version": [
+        1,
+        4,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "bbd5e5ad-2d74-56a2-8099-83ab59505384",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "One Mapas"
+    ]
+  }
+}

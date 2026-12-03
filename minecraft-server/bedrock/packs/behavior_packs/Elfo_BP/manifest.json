@@ -1,0 +1,59 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "One Mapas - Elfo",
+    "description": "Raca Elfo com Graca Elfica, flechas mais fortes e agilidade. Requer One Mapas Official Mods Container.",
+    "uuid": "16f50246-fe5a-54d5-b2bc-42fb3a694196",
+    "version": [
+      1,
+      4,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "2a4c4734-6bb5-5d66-8ae5-f796dbd03765",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "f8182b69-a6e9-5d97-83cb-42ed97b49e73",
+      "version": [
+        1,
+        4,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "c0221682-0c43-56e1-97d3-e92b96615a35",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "One Mapas"
+    ]
+  }
+}

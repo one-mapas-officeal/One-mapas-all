@@ -1,0 +1,59 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "One Mapas - Fada",
+    "description": "Raca Fada com forma alada (voo), po de fada que cura e tamanho minusculo. Requer One Mapas Official Mods Container.",
+    "uuid": "64bfb1ed-750b-522e-95f0-0d39ba8c9b92",
+    "version": [
+      1,
+      4,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "8156923f-06bc-5d20-8f6e-6d8eb18a3376",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "c16ab5ed-44eb-5f41-b978-502c23568eb5",
+      "version": [
+        1,
+        4,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "c0221682-0c43-56e1-97d3-e92b96615a35",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "One Mapas"
+    ]
+  }
+}

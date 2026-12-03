@@ -1,0 +1,59 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "One Mapas - Anao",
+    "description": "Raca Anao com Furia da Montanha, mineracao rapida e minerios em dobro. Requer One Mapas Official Mods Container.",
+    "uuid": "387f6a6c-daca-515f-9c14-839f32f4978e",
+    "version": [
+      1,
+      4,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "f19fb6fd-2c19-5d0f-bb3e-e8bd824f3427",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "f53ee6eb-ac5b-5f11-b22f-1d28dba65a0b",
+      "version": [
+        1,
+        4,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "c0221682-0c43-56e1-97d3-e92b96615a35",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "One Mapas"
+    ]
+  }
+}

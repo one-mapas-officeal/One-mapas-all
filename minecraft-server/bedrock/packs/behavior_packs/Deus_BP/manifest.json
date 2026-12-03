@@ -1,0 +1,59 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "One Mapas - Deus",
+    "description": "Raca Deus: todos os poderes das racas, sem fraquezas. Somente operadores. Requer One Mapas Official Mods Container.",
+    "uuid": "083c44cd-4097-5d0f-bf4a-f3115f2f8857",
+    "version": [
+      1,
+      4,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "2d1a99f3-2e12-58ed-b0a1-d512c67d30ce",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "92f72e4e-405c-534a-80cb-2beff6a8984b",
+      "version": [
+        1,
+        4,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "c0221682-0c43-56e1-97d3-e92b96615a35",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "One Mapas"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+# Sobe os 2 servidores nas portas que o gateway.py usa por padrão.
+# Depois rode:  python3 gateway.py   (Java TCP 25565, Bedrock UDP 19132, HTTPS 8443)
+services:
+  java:
+    image: registry.kubernetix.ai/one-mapas-officeal/mine-java:v1
+    ports: ["127.0.0.1:25566:25565"]
+    volumes: ["java-data:/data"]
+    restart: unless-stopped
+  bedrock:
+    image: registry.kubernetix.ai/one-mapas-officeal/mine-bedrock:v1
+    ports: ["127.0.0.1:19133:19132/udp"]
+    volumes: ["bedrock-data:/data"]
+    restart: unless-stopped
+volumes: {java-data: {}, bedrock-data: {}}

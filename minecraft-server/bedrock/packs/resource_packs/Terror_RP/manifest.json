@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "One Mapas - Terror (Recursos)",
+    "description": "Visual do Vulto.",
+    "uuid": "35bc80f2-4576-512a-8eed-4700b541eb04",
+    "version": [
+      1,
+      4,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "018fd177-d00b-5a85-a10b-3d64c809fa8e",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "2b704c83-1690-5d86-b8a9-45371b332502",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    }
+  ]
+}

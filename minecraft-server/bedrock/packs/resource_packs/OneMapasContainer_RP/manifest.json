@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "One Mapas Official Mods Container (Recursos)",
+    "description": "Texturas e textos do One Mapas Official Mods Container.",
+    "uuid": "bbd5e5ad-2d74-56a2-8099-83ab59505384",
+    "version": [
+      1,
+      4,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "f5f64a14-1c81-5c4e-8cec-fe8886217e87",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "c0221682-0c43-56e1-97d3-e92b96615a35",
+      "version": [
+        1,
+        4,
+        0
+      ]
+    }
+  ]
+}
